@@ -100,7 +100,7 @@
 
 ###
 
-<h2 align="left">🎶 Songs:</h2>
+<h2 align="left">🎶 Recently Played:</h2>
 
 ###
 
